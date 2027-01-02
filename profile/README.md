@@ -3,6 +3,7 @@
 Independent research, formal verification, and reproducible replication studies by **Kenji Sato**.
 
 - **Portal**: https://phase-shift-research.github.io
+- **Apps & Projects**: https://phase-shift-lab.github.io
 - **GitHub**: https://github.com/phase-shift-research
 - **X**: https://x.com/ks_iq404
 
